@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Its Me</title>
+  <link rel="stylesheet" href="Portfolio(Res).css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    /* Extra tweaks for responsiveness */
+    #mainbox {
+      padding-top: 120px;
+      text-align: center;
+    }
+    #name {
+      font-size: 2.5rem;
+    }
+    #des1 {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 576px) {
+      #name {
+        font-size: 1.8rem;
+      }
+      #des1 {
+        font-size: 0.95rem;
+      }
+    }
+    .card-body h2, .card-body h5 {
+      font-size: 1.2rem;
+    }
+    img.img-fluid {
+      max-height: 120px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ***********************************************NAV Start*********************************************************** -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">PORT<span class="text-primary">FOLIO</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skill">Skill</a></li>
+        <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- ************************************************NAV End********************************************** -->
+
+<!-- ************************************************Main Start******************************************* -->
+<div class="main bg-dark text-white vh-100 d-flex align-items-center" id="home">
+  <div class="container" id="mainbox">
+    <h1 id="name">Hi, My Name is <span class="text-primary">Dev</span></h1>
+    <p id="des1">Dedicated AI/ML and Software Engineering enthusiast.</p>
+    <a href="https://www.canva.com/design/DAGwln9yjX0/Bs9qOo7JDHLmeoK6tkOghQ/view" target="_blank">
+      <button type="button" class="btn btn-outline-light">Download Resume</button>
+    </a>
+  </div>
+</div>
+<!-- ************************************************Main End*********************************************** -->
+
+<!-- ************************************************About Start******************************************* -->
+<section class="bg-light py-5" id="about">
+  <div class="container">
+    <h2 class="text-center mb-4">About <span class="text-primary">Me</span></h2>
+    <p class="lead text-center text-muted">
+      I am a passionate and detail-oriented full-stack web developer with a strong foundation 
+      in <strong>Python</strong> and <strong>Django</strong>. I build responsive and dynamic 
+      websites using <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>, 
+      and <strong>Bootstrap</strong>.
+    </p>
+    <p class="text-center text-muted">
+      I enjoy solving complex problems and turning them into elegant, simple solutions. 
+      I thrive in collaborative environments and love learning new tools and technologies.
+    </p>
+  </div>
+</section>
+<!-- ************************************************About End*********************************************** -->
+
+<!-- ************************************************Skill Start******************************************* -->
+<div class="container" id="skill">
+  <h2 class="text-center text-dark mt-5">Skills</h2>
+  <div class="row py-5 text-center">
+
+    <div class="col-6 col-md-3 mb-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://cdn.dribbble.com/userupload/18586614/file/still-78981a422efa3d1a50dce3e8bdfa63a1.gif" 
+             class="card-img-top img-fluid p-3" alt="HTML Logo">
+        <div class="card-body"><h5>HTML5</h5></div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 mb-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://1000logos.net/wp-content/uploads/2020/09/CSS-Logo-2011.png" 
+             class="card-img-top img-fluid p-3" alt="CSS Logo">
+        <div class="card-body"><h5>CSS</h5></div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 mb-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://diziglobalsolution.com/wp-content/uploads/2023/04/javascript-logo-transparent-logo-javascript-images-3.png" 
+             class="card-img-top img-fluid p-3" alt="JS Logo">
+        <div class="card-body"><h5>JavaScript</h5></div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 mb-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-9XBbIeAbenf-75TQmDzTDddEfwsjRyGZSAbubG3VQH0IR_P0FbGj3n5s2DtZnimNv-s&usqp=CAU" 
+             class="card-img-top img-fluid p-3" alt="Bootstrap Logo">
+        <div class="card-body"><h5>Bootstrap</h5></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- ************************************************Skill End*********************************************** -->
+
+<!-- ************************************************Projects Start******************************************* -->
+<div class="container-fluid py-5" id="project">
+  <h2 class="text-center">Projects</h2>
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="The adventure.png" class="d-block w-100 img-fluid rounded" alt="Project 1">
+      </div>
+      <div class="carousel-item">
+        <img src="Explore the majestic asia.png" class="d-block w-100 img-fluid rounded" alt="Project 2">
+      </div>
+      <div class="carousel-item">
+        <img src="molly paradise.png" class="d-block w-100 img-fluid rounded" alt="Project 3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+<!-- ************************************************Projects End*********************************************** -->
+
+<!-- ************************************************Contact Start******************************************* -->
+<div class="container-fluid py-5" id="contact">
+  <h2 class="text-center mb-4">Contact Me</h2>
+  <form class="row g-3">
+    <div class="col-md-6">
+      <label class="form-label">Name</label>
+      <input type="text" class="form-control" placeholder="Arun Sharma">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" placeholder="sample@gmail.com">
+    </div>
+    <div class="col-12">
+      <label class="form-label">Address</label>
+      <input type="text" class="form-control" placeholder="Eg: Alpha house">
+    </div>
+    <div class="col-12">
+      <label class="form-label">Address 2</label>
+      <input type="text" class="form-control" placeholder="Eg: Karamana PO">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">City</label>
+      <input type="text" class="form-control" placeholder="Thiruvananthapuram">
+    </div>
+    <div class="col-md-4">
+      <label class="form-label">State</label>
+      <select class="form-select">
+        <option selected>Kerala</option>
+        <option>Tamil Nadu</option>
+        <option>Andhra Pradesh</option>
+        <option>Delhi</option>
+        <option>Odisha</option>
+        <option>Maharashtra</option>
+        <option>Gujarat</option>
+        <option>Uttar Pradesh</option>
+        <option>Karnataka</option>
+      </select>
+    </div>
+    <div class="col-md-2">
+      <label class="form-label">Pincode</label>
+      <input type="text" class="form-control" placeholder="695001">
+    </div>
+    <div class="col-12 text-center">
+      <button type="submit" class="btn btn-primary px-4">Send Message</button>
+    </div>
+  </form>
+</div>
+<!-- ************************************************Contact End*********************************************** -->
+
+<div class="end py-3 text-center bg-light">
+  <small>&copy; 2025 Dev Portfolio. All rights reserved.</small>
+</div>
+
+</body>
+</html>
